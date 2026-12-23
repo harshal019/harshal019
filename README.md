@@ -14,9 +14,12 @@
 
 ## 👋 Hi, I'm Harshal
 
-I'm Harshal Gharat, an **AWS Certified Cloud Practitioner** and Computer Engineering graduate based in Pune, India. I build AWS infrastructure with Terraform and automate deployments with Jenkins and Argo CD.
+I'm an **AWS Certified Cloud Practitioner** and Computer Engineering graduate with hands-on experience in cloud infrastructure, CI/CD automation and Kubernetes deployments.
 
-I enjoy tracing failures from a Git push to a running application. Two problems I've worked through are EKS nodes failing to join a cluster and private EC2 instances failing to reach package repositories.
+I enjoy automating repetitive tasks, building reliable infrastructure and troubleshooting issues from the first Jenkins build to the Kubernetes rollout.
+
+- ☁️ **Focused on** AWS, DevOps, Infrastructure as Code and DevSecOps
+- 🎯 **Open to** entry-level DevOps, Cloud Engineer and SRE roles
 
 [Projects](#projects) · [Technical skills](#skills) · [Troubleshooting](#debugging)
 
@@ -26,14 +29,14 @@ I enjoy tracing failures from a Git push to a running application. Two problems 
 
 ### [🍔 Food Delivery · DevSecOps pipeline on AWS EKS](https://github.com/harshal019/food-delivery-devops-microservices)
 
-Two Jenkins pipelines handle the release process. The first checks the code and image. The second deploys the release and verifies the rollout.
+I automated infrastructure provisioning, security checks and Kubernetes deployments for a food ordering app, then set up real-time monitoring on Amazon EKS.
 
-![Terraform](https://img.shields.io/badge/Terraform-7044C4?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-B51F29?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-AC3031?style=flat-square&logo=jenkins&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1478BA?style=flat-square&logo=docker&logoColor=white) ![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-994B00?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-7044C4?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-B51F29?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-AC3031?style=flat-square&logo=jenkins&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1478BA?style=flat-square&logo=docker&logoColor=white) ![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-994B00?style=flat-square) ![SonarQube](https://img.shields.io/badge/SonarQube-246D92?style=flat-square&logo=sonarqube&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-302665?style=flat-square&logo=trivy&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-B24220?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-AE4900?style=flat-square&logo=grafana&logoColor=white)
 
 - 🏗️ **Infrastructure** — Provisioned the VPC and EKS cluster with Terraform and configured build tools with Ansible.
-- 🔐 **Security** — Integrated SonarQube, OWASP Dependency-Check and Trivy into a **6-stage CI pipeline**.
-- 🚀 **Delivery** — Automated rolling deployments to EKS, checked rollout status and sent email notifications.
-- 📊 **Scaling** — Set the HPA to **2–5 replicas** at a **70% CPU target** and tracked pod health with Prometheus and Grafana.
+- 🔐 **CI and security** — Integrated SonarQube, OWASP Dependency-Check and Trivy into a **6-stage Jenkins CI pipeline**.
+- 🚀 **Delivery and scaling** — Automated rolling deployments and rollout checks. Configured the HPA for **2–5 replicas** at a **70% CPU target**.
+- 📊 **Monitoring** — Collected cluster metrics with Prometheus and tracked CPU usage and pod health in Grafana.
 
 <details>
 <summary><strong>📐 View the CI/CD pipeline</strong></summary>
@@ -63,13 +66,13 @@ flowchart TD
 
 ### [🏗️ Highly Available AWS Three-Tier Architecture using Terraform](https://github.com/harshal019/AWS-3-Tier-Architecture)
 
-The web tier accepts public requests while the application and database tiers stay private across two Availability Zones.
+I provisioned a three-tier application across two Availability Zones using modular Terraform configurations. Only the web tier accepts public requests.
 
-![VPC](https://img.shields.io/badge/VPC-604294?style=flat-square) ![EC2](https://img.shields.io/badge/EC2-A65000?style=flat-square) ![Nginx](https://img.shields.io/badge/Nginx-087842?style=flat-square&logo=nginx&logoColor=white) ![ALB](https://img.shields.io/badge/ALB-285C81?style=flat-square) ![RDS MySQL](https://img.shields.io/badge/RDS_MySQL-275B96?style=flat-square&logo=mysql&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7044C4?style=flat-square&logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-253C50?style=flat-square) ![VPC](https://img.shields.io/badge/VPC-604294?style=flat-square) ![EC2](https://img.shields.io/badge/EC2-A65000?style=flat-square) ![ALB](https://img.shields.io/badge/ALB-285C81?style=flat-square) ![Auto Scaling](https://img.shields.io/badge/Auto_Scaling-A65000?style=flat-square) ![RDS MySQL](https://img.shields.io/badge/RDS_MySQL-275B96?style=flat-square&logo=mysql&logoColor=white) ![CloudWatch](https://img.shields.io/badge/CloudWatch-87326E?style=flat-square)
 
-- 🌐 **Routing** — Sent web traffic through an external load balancer to Nginx and API requests through an internal load balancer to the application servers.
-- ⚙️ **Capacity** — Configured EC2 Auto Scaling across both Availability Zones.
-- 🗄️ **Database** — Restricted MySQL access with security groups and configured RDS Multi-AZ for automatic failover.
+- 🏗️ **Infrastructure as Code** — Organized provisioning into **seven Terraform modules** for networking, security, load balancing, compute, RDS, S3 and IAM.
+- 🌐 **Networking** — Routed requests through an external load balancer to Nginx and forwarded API traffic through an internal load balancer to private application servers.
+- ⚙️ **Availability** — Configured EC2 Auto Scaling across both zones and RDS MySQL Multi-AZ for database failover.
 - 🔔 **Monitoring** — Connected CloudWatch alarms to SNS for infrastructure alerts.
 
 <details>
@@ -97,18 +100,19 @@ flowchart TD
 
 [![View repository](https://img.shields.io/badge/View_repository-203A43?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshal019/AWS-3-Tier-Architecture)
 
+
 ---
 
 ### [🌍 Wanderlust · GitOps on Amazon EKS](https://github.com/harshal019/wanderlust-devsecops)
 
-For this MERN travel blog, Jenkins publishes the image and updates Git. Argo CD reconciles the cluster with the version recorded in Git.
+I built a GitOps workflow for a MERN travel blog on Amazon EKS. Jenkins publishes each release, and Argo CD keeps the cluster in sync with Git.
 
-![Jenkins](https://img.shields.io/badge/Jenkins-AC3031?style=flat-square&logo=jenkins&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1478BA?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-BB391D?style=flat-square&logo=git&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-B33F21?style=flat-square&logo=argo&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-305BC6?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-AC3031?style=flat-square&logo=jenkins&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1478BA?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-305BC6?style=flat-square&logo=kubernetes&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-B33F21?style=flat-square&logo=argo&logoColor=white) ![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-994B00?style=flat-square) ![Helm](https://img.shields.io/badge/Helm-25276A?style=flat-square&logo=helm&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-B24220?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-AE4900?style=flat-square&logo=grafana&logoColor=white)
 
-- 📦 **Build** — Configured Jenkins to build versioned images and publish them to Docker Hub.
-- 🔖 **Release** — Automated image tag updates in Kubernetes manifests so each release maps to a Git commit.
-- 🔄 **Deployment** — Configured Argo CD to sync manifest changes to EKS and trigger rolling updates.
+- 📦 **Continuous integration** — Configured Jenkins to scan code, build versioned images and publish them to Docker Hub.
+- 🔄 **GitOps delivery** — Automated image tag updates in Git so Argo CD could sync the manifests and trigger rolling updates.
 - 🔒 **HTTPS** — Pointed Route 53 at the application load balancer and configured TLS through Kubernetes Ingress with an ACM certificate.
+- 📊 **Monitoring** — Deployed Prometheus and Grafana with Helm to track cluster health and resource usage.
 
 <details>
 <summary><strong>📐 View the GitOps workflow</strong></summary>
@@ -194,21 +198,16 @@ Each case includes the change I made and the expected result of a follow-up chec
 
 </details>
 
-## 🎓 Certification and training
+## 🏅 Certifications
 
-<!-- Link this badge to the public Credly credential URL once confirmed. -->
-![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&labelColor=232F3E)
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&labelColor=232F3E)](https://www.credly.com/badges/64e2019b-b267-49b1-a333-49601d52771a/public_url)
 
-**Amazon Web Services** · January 2025 – January 2028  
-**DevOps Engineer Program** · StarAgile · 2026
-
-🌱 **Currently learning** — Reusable Terraform modules and automated infrastructure checks with GitHub Actions.
+**Amazon Web Services** · 25 January 2025 – 25 January 2028  
+[Verify credential on Credly ↗](https://www.credly.com/badges/64e2019b-b267-49b1-a333-49601d52771a/public_url)
 
 <div align="center">
 
 ### 🤝 Let's connect
-
-I'm open to entry-level DevOps, Cloud Engineering and SRE roles.
 
 [LinkedIn](https://www.linkedin.com/in/harshaldgharat/) · [Email me](mailto:harshalgharat154@gmail.com)
 
