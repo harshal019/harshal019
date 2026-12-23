@@ -20,7 +20,7 @@ I'm Harshal, a Computer Engineering graduate and AWS Certified Cloud Practitione
 - Built a **6-stage Jenkins CI pipeline** with SonarQube, OWASP Dependency-Check and Trivy. A separate delivery pipeline deploys to EKS, verifies the rollout and sends an email notification.
 - Configured Kubernetes to scale between **2 and 5 replicas** at a **70% CPU utilization target**. Monitored pod health and resource usage with Prometheus and Grafana.
 
-### [AWS Three-Tier Architecture · High availability](https://github.com/harshal019/AWS-3-Tier-Architecture)
+### [Highly Available AWS Three-Tier Architecture using Terraform](https://github.com/harshal019/AWS-3-Tier-Architecture)
 
 - Split the web, application and database tiers across **2 Availability Zones**. Routed requests through an external load balancer to Nginx and an internal load balancer to private application servers.
 - Used EC2 Auto Scaling for application capacity and Amazon RDS MySQL Multi-AZ for database failover.
