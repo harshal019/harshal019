@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Harshal Gharat | DevOps and AWS Cloud" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=175&section=header&text=Harshal%20Gharat&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=DevOps%20%7C%20AWS%20Cloud&descAlignY=57&descSize=19"/>
 
-**Open to entry-level DevOps, Cloud Engineering and SRE roles** · Pune, India
+**Open to entry-level DevOps, Cloud Engineering and SRE roles** · Mumbai, India
 
 [LinkedIn](https://www.linkedin.com/in/harshaldgharat/) · [Portfolio](http://portfolio.harshalgharat.site) · [Email](mailto:haarshalgharat@gmail.com)
 
